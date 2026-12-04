@@ -14,7 +14,9 @@ The analysis focuses on:
 - Shipping method performance.
 - Business performance indicators.
 - Data-driven business insights.
+## 📊 Dashboard Preview
 
+![Supply Chain Analysis Dashboard](supply-chain-dashboard.png)
 ## 🛠️ Tools & Technologies
 
 - Microsoft Excel
