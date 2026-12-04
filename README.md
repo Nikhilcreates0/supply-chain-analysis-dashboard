@@ -32,8 +32,8 @@ The analysis focuses on:
 
 | KPI | Value |
 |---|---:|
-| Total Sales | 2,297,200.86 |
-| Total Profit | 598,659.60 |
+| Total Sales | ₹ 3,67,84,735 |
+| Total Profit | ₹ 39,66,903 |
 
 ## 🔍 Key Business Insights
 
